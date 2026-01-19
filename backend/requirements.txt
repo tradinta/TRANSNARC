@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+python-docx
+python-pptx
+pypdf
+ffmpeg-python
+openai-whisper
+Pillow
+pytesseract
+babel
+polib
+websockets
+celery[redis]
+redis
